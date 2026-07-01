@@ -104,7 +104,6 @@ The main logic is in `passstrength.py`:
 
 ## Future Improvements
 
-- Hide password input while typing using Python's `getpass` module.
 - Add checks for common passwords such as `password123` or `admin123`.
 - Detect repeated or predictable patterns like `aaaaaa` or `12345678`.
 - Wrap the logic in functions to make the script easier to test and reuse.

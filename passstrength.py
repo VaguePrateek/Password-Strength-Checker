@@ -1,6 +1,7 @@
 import re
+import getpass
 
-password = input("Enter Your Password : ")
+password = getpass.getpass("Enter Your Password : ")
 length = len(password)
 score = 0
 feedback = []
@@ -42,6 +43,6 @@ else:
 print(f"Strength : {strength}")
 
 if feedback:
-    print("Improve it by adding: " + ", ".join(feedback))
+    print("Improve it by adding: " + ", ".join(feedback))           
 else:
-    print("Great password!")
+    print("Great password!")    
